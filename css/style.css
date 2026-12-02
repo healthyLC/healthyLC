@@ -129,13 +129,15 @@ header {
 
 .lifestyle-statement {
     text-align: center;
-    padding: 30px 0;
+   margin: 40px auto;
+    padding: 20px 0;
 }
 
 .lifestyle-statement h2 {
     font-size: 42px;
     line-height: 1.2;
-    margin-bottom: 40px;
+   margin-top: 0;
+    margin-bottom: 30px;
 }
 
 .healthy-word {
@@ -182,10 +184,6 @@ header {
 
 .healthy-examples span:nth-child(even) {
     transform: rotate(3deg);
-}
-
-.healthy-examples span:nth-child(3n+2) {
-    background-color: var(--golden);
 }
 
 .healthy-examples span:hover {
@@ -340,6 +338,7 @@ section {
 
 #who {
     text-align: center;
+   margin-top: 40px;
 }
 
 #who > p {
@@ -780,7 +779,23 @@ h3 {
 }
 
 .healthy-word {
-    font-size: 54px;
+    display: table;
+    position: relative;
+    font-size: 72px;
+    transform: rotate(-3deg);
+    margin: 0 auto 25px;
+}
+
+.healthy-word::after {
+    content: "";
+    position: absolute;
+    left: -5%;
+    bottom: -12px;
+    width: 110%;
+    height: 22px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 24'%3E%3Cpath d='M5 16 Q125 -2 295 10 Q160 10 35 21' fill='none' stroke='%23F1CD6C' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
 }
 
 .healthy-examples {
