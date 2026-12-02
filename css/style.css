@@ -355,6 +355,7 @@ section {
 .nav-links {
     display: flex;
     gap: 25px;
+   align-items: center;
 }
 
 .nav-links a {
@@ -367,6 +368,19 @@ section {
     color: var(--coastal);
 }
 
+.nav-links .nav-cta {
+    background-color: var(--golden);
+    color: var(--forest);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links .nav-cta:hover {
+    background-color: var(--forest);
+    color: var(--white);
+}
 /* =========================
    CONTACT / NEXT STEP
    ========================= */
