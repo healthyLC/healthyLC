@@ -5,6 +5,7 @@
 :root {
     --forest: #374f2f;
     --sage: #8BAF8B;
+   --pale-sage: #E6ECE2;
     --coastal: #397B7A;
     --golden: #F1CD6C;
     --cream: #F7F4EC;
@@ -148,7 +149,24 @@ header {
 
 section {
     max-width: 900px;
-    margin: 60px auto;
+    margin: 100px auto;
+}
+
+/* HOMEPAGE SECTION BANDS */
+
+.section-band {
+    max-width: none;
+    margin: 0 -40px;
+    padding: 80px 40px;
+}
+
+.section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-sage {
+    background-color: var(--pale-sage);
 }
 
 
@@ -605,7 +623,12 @@ footer {
 }
  
    section {
-    margin: 45px auto;
+    margin: 65px auto;
+}
+
+   .section-band {
+    margin: 0 -20px;
+    padding: 50px 20px;
 }
    
    body {
