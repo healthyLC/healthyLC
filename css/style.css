@@ -82,36 +82,64 @@ header {
    LIFESTYLE BANNER
    ========================= */
 
-.lifestyle-banner {
-    max-width: 1100px;
-    min-height: 450px;
-    background-image: 
-       linear-gradient(rgba(55, 79, 47, 0.45), rgba(55, 79, 47, 0.21)),
-       url("../images/healthy.lifestyle.jpg");
+/* =========================
+   PHOTOGRAPHIC HERO
+   ========================= */
+
+.hero-wrapper {
+    background-image:
+        linear-gradient(
+            rgba(30, 45, 27, 0.65),
+            rgba(30, 45, 27, 0.55)
+        ),
+        url("../images/healthy.lifestyle.jpg");
+
     background-size: cover;
     background-position: center 30%;
-    border-radius: 14px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    margin: -40px -40px 0;
+    padding: 20px 40px 60px;
 }
 
-.banner-content {
-   text-align: center;
-   padding: 40px;
+.hero-wrapper header {
+    margin: 90px auto 60px;
 }
 
-.banner-content h2 {
-   color: var(--white);
-   font-size: 42px;
-   margin-bottom: 10px;
+.hero-wrapper h1 {
+    color: var(--white);
 }
 
-.banner-content p {
-   color: var(--white);
-   font-size: 22px;
-   font-weight: bold;
+.hero-wrapper header p {
+    color: var(--white);
+}
+
+.hero-wrapper .logo {
+    color: var(--white);
+}
+
+.hero-wrapper .nav-links a:not(.nav-cta) {
+    color: var(--white);
+}
+
+.hero-wrapper .nav-links a:not(.nav-cta):hover {
+    color: var(--golden);
+}
+
+/* =========================
+   LIFESTYLE STATEMENT
+   ========================= */
+
+.lifestyle-statement {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.lifestyle-statement h2 {
+    margin-bottom: 15px;
+}
+
+.lifestyle-statement p {
+    font-size: 22px;
+    color: var(--coastal);
 }
 
 /* =========================
@@ -615,16 +643,25 @@ h3 {
       font-size: 15px;
    }
 
+.hero-wrapper {
+    margin: -20px -20px 0;
+    padding: 15px 20px 40px;
 
-.lifestyle-banner {
-   background-image: 
-      linear-gradient(rgba(55, 79, 47, 0.65), rgba(55, 79, 47, 0.65)),
-      url("../images/healthy.lifestyle.jpg");
-                      }
+    background-image:
+        linear-gradient(
+            rgba(30, 45, 27, 0.75),
+            rgba(30, 45, 27, 0.65)
+        ),
+        url("../images/healthy.lifestyle.jpg");
+}
 
-   .banner-content h2 {
-      font-size: 32px;
-   }
+.hero-wrapper header {
+    margin: 60px auto 30px;
+}
+
+.lifestyle-statement p {
+    font-size: 18px;
+}
 
    .articles-grid {
       grid-template-columns: 1fr; 
