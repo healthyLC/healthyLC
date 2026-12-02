@@ -145,7 +145,7 @@ header {
     font-size: 72px;
     text-decoration: underline;
     text-decoration-color: var(--golden);
-    text-decoration-style: wavy;
+    text-decoration-style: curved;
     text-decoration-thickness: 4px;
     text-underline-offset: 8px;
     transform: rotate(-3deg);
