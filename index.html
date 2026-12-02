@@ -73,15 +73,7 @@
         for everyone.
     </h2>
 
-    <div class="healthy-examples">
-        <span>A mountain hike</span>
-        <span>A Sunday lie-in</span>
-        <span>A slice of cake</span>
-        <span>A personal best</span>
-        <span>A walk with a friend</span>
-        <span>Saying no</span>
-        <span>Trying something new</span>
-    </div>
+    <div class="healthy-examples"></div>
 
     <p class="lifestyle-message">
         There is no one way to be healthy.
@@ -398,6 +390,105 @@
     <footer>
         <p>Healthy LC</p>
     </footer>
+
+    <script>
+    const healthyExamples = [
+        "A mountain hike",
+        "A Sunday lie-in",
+        "A slice of cake",
+        "A personal best",
+        "A walk with a friend",
+        "Saying no",
+        "Trying something new",
+        "Dancing in the kitchen",
+        "A muddy walk",
+        "Lifting something heavy",
+        "An early night",
+        "Dinner with friends",
+        "Taking a rest day",
+        "Eating your veggies",
+        "Getting outside",
+        "Asking for help",
+        "A good belly laugh",
+        "Setting boundaries",
+        "Putting your phone down",
+        "A spontaneous adventure",
+        "Reading a good book",
+        "Drinking more water",
+        "A family dinner",
+        "Taking the stairs",
+        "Making time for yourself",
+        "A moment of silence",
+        "A breath of fresh air",
+        "Trying a new recipe",
+        "Celebrating small wins",
+        "Doing absolutely nothing",
+        "Getting stronger",
+        "A Friday night pizza",
+        "Playing with your kids",
+        "A good stretch",
+        "Making mistakes",
+        "Starting again",
+        "A morning coffee in the garden",
+        "A dip in the sea",
+        "Taking a deep breath",
+        "A bowl of fresh berries",
+        "Moving because you love it",
+        "Getting enough sleep",
+        "Listening to your body",
+        "Enjoying food without guilt",
+        "A bike ride",
+        "A little self-compassion",
+        "Growing your own food",
+        "A screen-free evening",
+        "Letting go of perfection",
+        "A picnic in the park",
+        "Taking the scenic route",
+        "Learning a new skill",
+        "A homemade meal",
+        "Spending time alone",
+        "A rainy day indoors",
+        "Doing something that scares you",
+        "A change of routine",
+        "Choosing yourself",
+        "Progress, not perfection",
+        "Finding your balance"
+    ];
+
+    const healthyColors = [
+        "#E6ECE2",
+        "#F1CD6C",
+        "#D5E6E4",
+        "#8BAF8B"
+    ];
+
+    // Shuffle the healthy examples
+    const shuffled = [...healthyExamples];
+
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] =
+            [shuffled[j], shuffled[i]];
+    }
+
+    // Select 12 random examples
+    const selected = shuffled.slice(0, 12);
+
+    const container = document.querySelector(".healthy-examples");
+
+    // Create and colour each span
+    selected.forEach(example => {
+        const span = document.createElement("span");
+
+        span.textContent = example;
+
+        span.style.backgroundColor = healthyColors[
+            Math.floor(Math.random() * healthyColors.length)
+        ];
+
+        container.appendChild(span);
+    });
+</script>
     
 </body>
 </html>
