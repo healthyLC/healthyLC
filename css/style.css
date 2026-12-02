@@ -207,6 +207,19 @@ section {
    color: var(--white);
 }
 
+/* OUTLINED BUTTON */
+
+.cta-outline {
+    background-color: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.cta-outline:hover {
+    background-color: var(--white);
+    color: var(--forest);
+}
+
 /* =========================
    WHO HEALTHY LC IS FOR
    ========================= */
