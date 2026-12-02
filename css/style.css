@@ -311,10 +311,7 @@ section {
    ABOUT
    ========================= */
 
-#about {
-   max-width: 900px;
-   margin: 0 auto;
-}
+
 
 .about-content {
     max-width: 1000px;
@@ -326,10 +323,8 @@ section {
 }
 
 .about-text {
-    background-color: var(--sage);
-    padding: 40px;
-    border-radius: 14px;
-    box-shadow: 0 4px 12px rgba(38, 49, 43, 0.08);
+    padding: 20px 0;
+  line-height: 1.7;
 }
 
 .about-text h3 {
@@ -656,7 +651,7 @@ h3 {
    }
 
    .about-text {
-    padding: 25px;
+    padding: 0;
 }
 
    .about-content { 
