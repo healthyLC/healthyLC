@@ -125,21 +125,81 @@ header {
     color: var(--golden);
 }
 
-/* =========================
-   LIFESTYLE STATEMENT
-   ========================= */
+/* LIFESTYLE STATEMENT */
 
 .lifestyle-statement {
     text-align: center;
-    padding: 20px 0;
+    padding: 30px 0;
 }
 
 .lifestyle-statement h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.healthy-word {
+    display: block;
+    font-size: 72px;
+    text-decoration: underline;
+    text-decoration-color: var(--golden);
+    text-decoration-style: wavy;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 8px;
+    transform: rotate(-3deg);
     margin-bottom: 15px;
 }
 
-.lifestyle-statement p {
-    font-size: 22px;
+.different-word {
+    display: block;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: normal;
+    color: var(--coastal);
+}
+
+.healthy-examples {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+.healthy-examples span {
+    background-color: var(--pale-sage);
+    color: var(--forest);
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+.healthy-examples span:nth-child(odd) {
+    transform: rotate(-3deg);
+}
+
+.healthy-examples span:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.healthy-examples span:nth-child(3n+2) {
+    background-color: var(--golden);
+}
+
+.healthy-examples span:hover {
+    transform: rotate(0deg) scale(1.08);
+}
+
+.lifestyle-message {
+    font-size: 18px;
+}
+
+.lifestyle-closing {
+    font-size: 24px;
+    font-family: Georgia, serif;
+    font-style: italic;
     color: var(--coastal);
 }
 
@@ -715,8 +775,25 @@ h3 {
     margin: 60px auto 30px;
 }
 
-.lifestyle-statement p {
-    font-size: 18px;
+.lifestyle-statement h2 {
+    font-size: 32px;
+}
+
+.healthy-word {
+    font-size: 54px;
+}
+
+.healthy-examples {
+    gap: 12px;
+}
+
+.healthy-examples span {
+    font-size: 14px;
+    padding: 10px 16px;
+}
+
+.lifestyle-closing {
+    font-size: 20px;
 }
 
    .articles-grid {
