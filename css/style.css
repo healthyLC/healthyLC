@@ -375,39 +375,26 @@ section {
     text-align: center;
 }
 
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.contact-card {
-    background-color: var(--white);
-    padding: 30px;
-    border-radius: 14px;
-    box-shadow: 0 4px 12px rgba(38, 49, 43, 0.08);
-   transition: transform 0.2s ease;
-}
-
-.contact-card:hover {
-   transform: translateY(-5px);
-}
-
-.contact-card h3 {
-    color: var(--forest);
-    font-size: 26px;
-}
-
-.contact-card p {
-    margin-bottom: 25px;
-}
-
 .contact-philosophy {
     margin-top: 50px;
     font-size: 24px;
     font-weight: bold;
-    color: var(--golden);
+    color: var(--forest);
+}
+
+.contact-email {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.contact-email a {
+    color: var(--coastal);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.contact-email a:hover {
+    color: var(--forest);
 }
 
 /* =========================
@@ -614,9 +601,6 @@ h3 {
       font-size: 15px;
    }
 
-.contact-grid {
-   grid-template-columns: 1fr;
-}
 
 .lifestyle-banner {
    background-image: 
