@@ -169,6 +169,31 @@ section {
     background-color: var(--pale-sage);
 }
 
+.section-forest {
+    background-color: var(--forest);
+    color: var(--white);
+}
+
+.section-forest h2 {
+    color: var(--white);
+}
+
+.section-forest .contact-philosophy {
+    color: var(--white);
+}
+
+.section-forest .contact-email a {
+    color: var(--golden);
+}
+
+.section-forest .contact-email a:hover {
+    color: var(--white);
+}
+
+.section-forest .cta-button:hover {
+    background-color: var(--white);
+    color: var(--forest);
+}
 
 /* =========================
    SERVICES
